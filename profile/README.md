@@ -2,6 +2,8 @@
 
 <img src="https://github.com/jetblacksportscardsanddiecasts.png" width="120" alt="Jet Black Sports Cards and DieCasts emblem">
 
+<sub>Logo and provenance: <a href="https://github.com/jetblacksportscardsanddiecasts/.github/tree/main/branding">branding</a></sub>
+
 # Jet Black Sports Cards & DieCasts
 
 Sports cards, collectibles and diecast vehicles
